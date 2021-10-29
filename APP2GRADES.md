@@ -61,6 +61,8 @@ The following tests should be carried out first without any coding:-
 8. Add a ModuleMark to a student
 9. Print out the Transcript.
 
+![Stage 1 Proof](https://github.com/BNU-CO452/bluej-apps21-2arrar/blob/master/app212-grades/tests/EVID-APP2-STAGE1.PNG)
+
 ## Testing Stage 2
 You will see that the Student class cannot print out grades, module details or marks.  
 
