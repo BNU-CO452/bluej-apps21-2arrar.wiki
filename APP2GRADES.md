@@ -88,6 +88,15 @@ The text file should be stored in the repository, and a link to that file added 
      
 [Link to the Terminal Window Tests Stage 2](https://github.com/BNU-CO452/bluej-apps21-2arrar/blob/master/app212-grades/tests/Stage2Proof2.txt)
 
+## Additional Tests
+
+Test to see if a grade is given when a module is not passed-
+[
+
+What happens if a mark of 200 is entered/ What happens if a 5th module is added to a course.
+
+[
+
 ## Real Marking System
 ![BNU-CMS](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/images/bnu-cms.jpg)
 
