@@ -39,7 +39,12 @@ Marks are always whole numbers and they can be converted into grades using the f
 
 ## Advanced Requirements
 1. Add a list of students to the course class.
+![Advanced Step 1](https://github.com/BNU-CO452/bluej-apps21-2arrar/blob/master/app212-grades/tests/AdvancedStage1.PNG)
+[Advanced Step 1 Terminal](https://github.com/BNU-CO452/bluej-apps21-2arrar/blob/master/app212-grades/tests/AdvancedStage1.txt)
+
 2. Print out an enrolment list for a course.
+I attempted to try and code an action that would help print all the Students enrolled in the course, however I was unable to do so. Here is the attempted code used to try create the action. Due to this, Step 2 is not complete.
+[Advanced Step 2 ATTEMPTED](https://github.com/BNU-CO452/bluej-apps21-2arrar/blob/master/app212-grades/tests/Advanced%20Stage%20Fail.txt)
 
 ## Design
 *To be replaced by the student*
