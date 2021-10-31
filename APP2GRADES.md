@@ -93,10 +93,13 @@ The text file should be stored in the repository, and a link to that file added 
 Test to see if a grade is given when a module is not passed.
 
 ![Additional Test 1](https://github.com/BNU-CO452/bluej-apps21-2arrar/blob/master/app212-grades/tests/Stage2BelowMarksProof.PNG)
+[Additional Test 1 Terminal](https://github.com/BNU-CO452/bluej-apps21-2arrar/blob/master/app212-grades/tests/Stage2BelowMarksProof.txt)
+
 
 What happens if a mark of 200 is entered/ What happens if a 5th module is added to a course.
 
 ![Additional Test 2](https://github.com/BNU-CO452/bluej-apps21-2arrar/blob/master/app212-grades/tests/Stage2AboveMarkNewCourse.PNG)
+[Additional Test 2 Terminal](https://github.com/BNU-CO452/bluej-apps21-2arrar/blob/master/app212-grades/tests/Stage2AboveMarksNewCourse.txt)
 
 ## Real Marking System
 ![BNU-CMS](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/images/bnu-cms.jpg)
