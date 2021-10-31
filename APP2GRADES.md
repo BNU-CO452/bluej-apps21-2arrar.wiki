@@ -109,8 +109,8 @@ A list of 5 possible limitations of its functionality or improvements that could
 
 <em>To be Added by the student</em>
 
-1. Feature/Improvement/Limitation
-2. Feature/Improvement/Limitation
-3. Feature/Improvement/Limitation
-4. Feature/Improvement/Limitation
-5. Feature/Improvement/Limitation
+1. Unfortunately there is no user interface, meaning the program can only be used within the BlueJ Software
+2. No continuous information such as year/attendance/work hand-ins is recorded
+3. A feature of this program is that it successfully displays applied information in its correct formats
+4. An improvement of this program would be to improve detail layout
+5. Another improvement would be to be able to add multiple courses and have them displayed when prompted
