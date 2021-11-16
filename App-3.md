@@ -80,8 +80,8 @@ A list of 5 possible limitations of its functionality or improvements that could
 
 <em>To be Added by the student</em>
 
-1. Feature/Improvement/Limitation
-2. Feature/Improvement/Limitation
-3. Feature/Improvement/Limitation
-4. Feature/Improvement/Limitation
-5. Feature/Improvement/Limitation
+1. The Search function only goes off pre-fixes, could work better including suffixes too
+2. the Product below feature would work better if a custom input could be made rather than 15
+3. Implement a feature that allows for manual data entries for new games
+4. Some sort of user interface for easier navigation instead of just using blueJ
+5. The program is limited to only proving stockBelow, could include a stockAbove.
