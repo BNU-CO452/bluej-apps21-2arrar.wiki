@@ -43,6 +43,10 @@ The first feature that is required by the user is to be offered a menu of choice
 2. **Print** all the products 
 3. **Quit** the application
 
+![Basic Req. Image](https://github.com/BNU-CO452/bluej-apps21-2arrar/blob/master/app214-stock/tests/BasicReq.PNG)
+[Link to Terminal output ](https://github.com/BNU-CO452/bluej-apps21-2arrar/blob/master/app214-stock/tests/BasicReq.txt)
+
+
 ### Main Requirements
 
 Once the basic menu is working then extend the menu to offer the following additional features.  
