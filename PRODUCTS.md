@@ -85,27 +85,27 @@ Please watch this video [How to Create Class and Use Case Diagrams using Visual 
 
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|
-| 01 | Print products | "print" | 10 Products printed |  | |
-| 02 | Quit App | "quit" | Application ends |  | |
-| 03 | Add Product | "add", new ID and name | Product added |  | |
-| 04 | Add Product | "add", existing ID | Error Message |  | |
-| 05 | Remove Product | "remove", existing ID | Product Removed |  | |
-| 06 | Remove Product | "remove", non-existing ID | Error Message |  | |
-| 07 | Buy Product | "buy", id = 100, amount = 4 | Stock increased by 4 |  | |
-| 08 | Sell Product | "sell", id = 100, amount = 4 | Stock decreased by 4 |  | |
-| 09 | Search Products | "search", name = "xxx" | Products that match "xxx" |  | |
-| 10 | Low stock Products | "low stock", quantity = 1 | List of low stock products |  | |
-| 11 | Re-stock Products | "re-stock", quantity = 1 | List of products re-stocked |  | |
+| 01 | Print products | "print" | 10 Products printed | Done as expected | |
+| 02 | Quit App | "quit" | Application ends | Done as expected | |
+| 03 | Add Product | "add", new ID and name | Product added | Done as expected | |
+| 04 | Add Product | "add", existing ID | Error Message | Somehow added new product | so it somehow added on an existing product ID, internal code issue|
+| 05 | Remove Product | "remove", existing ID | Product Removed | Done as expected | |
+| 06 | Remove Product | "remove", non-existing ID | Error Message | Done as expected** | **provided error, yet also said 'removed' |
+| 07 | Buy Product | "buy", id = 103, amount = 4 | Stock increased by 4 | Done as expected | |
+| 08 | Sell Product | "sell", id = 103, amount = 4 | Stock decreased by 4 | Done as expected | |
+| 09 | Search Products | "search", name = "xxx" | Products that match "xxx" | Done as expected | |
+| 10 | Low stock Products | "low stock", quantity = 1 | List of low stock products | Done as expected | |
+| 11 | Re-stock Products | "re-stock", quantity = 1 | List of products re-stocked | Done as expected** | **ghost product visible |
 
 *The student must provide a link to a text file recording (or recordings) of this testing from a terminal window*   
 
-[Tests 1 to 6.txt]()   
-[Tests 7 to 11.txt]()   
+[Tests 1 to 6.txt](https://github.com/BNU-CO452/bluej-apps21-2arrar/blob/master/app214-stock/tests/Tests16.txt)   
+[Tests 7 to 11.txt](https://github.com/BNU-CO452/bluej-apps21-2arrar/blob/master/app214-stock/tests/Tests711.txt)   
 
 ## Evaluation (10  Marks)
 *Imagine that Amazon were considering switching to use your java application, name the 5 most important features that you would need to add in order for it to be useable to Amazon*
-1. Feature/Improvement/Limitation
-2. Feature/Improvement/Limitation
-3. Feature/Improvement/Limitation
-4. Feature/Improvement/Limitation
-5. Feature/Improvement/Limitation
+1. If amazon were to use my application, they would find that it produces ghost products that remain dormant, improvement to be made to fix it.
+2. No actual way to save or contain the information input in the system, along with no GUI, just command line
+3. the application is not connected to any sort of database, meaning all previous entries must be hard-coded
+4. No physical output method, apart from terminal text- meaning no reports can be made of the computed data
+5. Improvements to be made on code and input validation- referring to the removal of removing a non-existent ID.
