@@ -1,8 +1,25 @@
 # App21-06: Zuul Game - Console Application
 *[IntelliJ Ultimate IDEA IJ-App06-Zuul Project](https://github.com/BNU-CO452/BlueJ-Apps)*
 
-## Description (10 Marks)
-*The student should write a description of their specific game, including how the game can be won or lost*     
+## Description (10 Marks )
+
+You assume the role of a Soviet Pilot.
+
+After receiving your state training and being sent over to a stronghold near an on-going conflict between the Red Army(You) and a collection of rebels.
+
+You are on your first flight patrol and begin to slowly veer off your assigned flight path.
+
+Before you know it- you’ve been hit and accidentally drop a toxic bomb whilst nose-diving into the sands you were once flying over.
+
+You awake to find yourself surrounded by debris.
+
+You must find yourself a gas mask and a flare to help signal your recovery, but it’s easier said than done.
+
+The rebels are in the area trying to find the downed pilot so your journey won’t be easy.
+
+
+
+
 
 This game is based on the classic console based game  *Colossal Cave Adventure* by Will Crowther (1975) see
   
