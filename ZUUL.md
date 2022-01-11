@@ -9,11 +9,11 @@ After receiving your state training and being sent over to a stronghold near an 
 
 You are on your first flight patrol and begin to slowly veer off your assigned flight path.
 
-Before you know it- you’ve been hit and accidentally drop a toxic bomb whilst nose-diving into the sands you were once flying over.
+Before you know it- you’ve been hit and you find yourself nose-diving into the sands you were once flying over.
 
 You awake to find yourself surrounded by debris.
 
-You must find yourself a gas mask and a flare to help signal your recovery, but it’s easier said than done.
+You must find yourself a flare to help signal your recovery, but it’s easier said than done.
 
 The rebels are in the area trying to find the downed pilot so your journey won’t be easy.
 
