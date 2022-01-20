@@ -48,6 +48,7 @@ Students can work in teams of 2 for this application.
 ## Zuul Locations (10 Marks)
 *The student should replace this simple diagram to show how all the locations in the new game connect*
 ![Zuul Starting Locations](https://github.com/BNU-CO452/bluej-apps21-2arrar/blob/master/app216-zuul2%20-%20REAL/Game%20Designs/MAP2.PNG)
+***Note, Area Lake and Crash do have a link, however I unfortunately set the line colour to white.
 
 ## Software Design (20 Marks)
 
