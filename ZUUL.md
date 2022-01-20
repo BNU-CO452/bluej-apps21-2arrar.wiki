@@ -40,6 +40,8 @@ The game prototype must include the following new features:-
 3. A Map object that contains a set of at least 8 interconnected locations
 4. An increased set of recognised commands (minimum of 2 additional commands)
 5. A clear single objective with a way of winning the game, and losing the game.
+6. A Working battle sequence
+7. Functioning inventory
 
 Students can work in teams of 2 for this application.
 
