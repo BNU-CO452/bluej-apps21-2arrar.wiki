@@ -73,10 +73,30 @@ Using this pattern each **Command** is a kind of **ZuulCommand** (inheritance) a
 ## Black Box Testing (20 marks for 20 Black Box Tests)
 *Each member of the team must product at least 10 Black Box tests and a minimum of 20 in total*
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
-|:---:|-----|------|------|------|------|    
-| 01 | South from Valley  | "Go South" from valley | Enter Slit |  | |    
-| 02 | West from Valley | "Go West" from valley | No exit message |  | |    
-| 03 | Wrong Direction | "Go Home" from valley | Go where? message |  | |    
+|:---:|-----|------|------|------|------|
+| 01 | To print welcome screen | Input none | Print welcome screen | As Expected | | 
+| 02 | To pause until input is given | Input any | Continue to backstory | As Expected | | 
+| 03 | To print backstory | Input none | print backstory | As Expected | |           
+| 04 | To name the player  | SENTRY given as name | To display input name | As expected | |    
+| 05 | To input letter at Trait section | Letter input instead of number | Disregarded input | As expected  | |    
+| 06 | To pick trait1 | Input 1 | Continue and print 'masochist' message | As Expected | |   
+| 07 | To print given name | Input none | To print players given name | As Expected | |   
+| 08 | To print scenario | Input none | to print scenario | As Expected | |   
+| 09 | To print Stats | Input STATS | print player stats | As Expected | |   
+| 10 | To go NORTH | Input 'go north' | send player north | As Expected | |   
+| 11 | To initiate battle | Input after 'go [location' | to initiate a battle | As Expected | |   
+| 11 | To display display random enemy | Input none | to print a random enemy name | As Expected | |   
+| 12 | To Attack enemy | Input 1 | Display attack screen | As Expected | |   
+| 13 | To eat ration | Input 2 | Increase health | As Expected | If health at 5, no change witnessed |   
+| 14 | To escape | Input 3 | display 'escape' attempt screen | As Expected | |   
+| 15 | Go elsewhere from Market | Input 'go abcd' | 'Go Where' | As Expected |  |   
+| 16 | Take any item available | Take [x] | Takes item and removes it from area | Fails | No logical response, feature removed? |   
+| 17 | To see if XP changed | Input Stats | Reveal a change in XP | As Expected | |   
+| 18 | To use Flare | Input FLARE | Flare Sequence initiated | As Expected | |   
+| 19 | To end/quit | Input 'quit' | Game ends | As Expected | |   
+  
+
+ 
 ## Game Walkthroughs (Testing 40% of total)
 
 *To test the game the student must produce one example walkthrough of playing the game such as the one shown below, and demonstrate a walkthrough live.
