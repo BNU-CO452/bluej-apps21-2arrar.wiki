@@ -58,10 +58,10 @@ Students can work in teams of 2 for this application.
 ### UML Use Case Diagram (20 Marks for 10 use cases)
 *The student should add a use case diagram summarising the functionality of the game* 
 
-![Use Case Diagram](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/images/App06%20Use%20Cases.jpg)  
+![Use Case Diagram](https://github.com/BNU-CO452/bluej-apps21-2arrar/blob/master/app216-zuul2%20-%20REAL%20-%20Copy2/Game%20Designs/UML%20ACtor.PNG)  
 
 ### UML Class Diagram (20 marks for 10 classes)
-*The student should replace this class diagram with a full class diagram of their completed game showing attributes and methods* 
+![UML Class Diagram](https://github.com/BNU-CO452/bluej-apps21-2arrar/blob/master/app216-zuul2%20-%20REAL%20-%20Copy2/Game%20Designs/ClassDiagram.PNG)
 
 The design must be an extension of this basic design which is based on the [Command Design Pattern](https://refactoring.guru/design-patterns/command).
 Using this pattern each **Command** is a kind of **ZuulCommand** (inheritance) and is responsible for executing that command.
@@ -69,6 +69,7 @@ Using this pattern each **Command** is a kind of **ZuulCommand** (inheritance) a
 ![Basic Design](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/images/App21-06%20Classes.jpg)
 
 *The student should include a more detailed Class Diagram *
+![UML Class Diagram](https://github.com/BNU-CO452/bluej-apps21-2arrar/blob/master/app216-zuul2%20-%20REAL%20-%20Copy2/Game%20Designs/ClassDiagram.PNG)
 
 ## Black Box Testing (20 marks for 20 Black Box Tests)
 *Each member of the team must product at least 10 Black Box tests and a minimum of 20 in total*
@@ -95,7 +96,11 @@ Using this pattern each **Command** is a kind of **ZuulCommand** (inheritance) a
 | 18 | To use Flare | Input FLARE | Flare Sequence initiated | As Expected | |   
 | 19 | To end/quit | Input 'quit' | Game ends | As Expected | |   
   
+[Tests 1-8](https://github.com/BNU-CO452/bluej-apps21-2arrar/blob/master/app216-zuul2%20-%20REAL%20-%20Copy2/Game%20Designs/Tests%201-8.txt)
 
+[Tests 8-14](https://github.com/BNU-CO452/bluej-apps21-2arrar/blob/master/app216-zuul2%20-%20REAL%20-%20Copy2/Game%20Designs/Tests%208-14.txt)
+
+[Tests 14-20](https://github.com/BNU-CO452/bluej-apps21-2arrar/blob/master/app216-zuul2%20-%20REAL%20-%20Copy2/Game%20Designs/Tests%2014-20.txt)
  
 ## Game Walkthroughs (Testing 40% of total)
 
@@ -115,5 +120,24 @@ These walkthroughs should include*
 ## Programming Issues (20 marks for 10 issues)
 *Each member of the team must have posted at least 5 issues and a total of 10 issues*
 
+-----------------I Worked Solo-------------------------
+----------Un-githubbed issues include------------------
+(1) Problems with integrating pre-created code (gamelogic into game) --Fixed
+(2) Enemy would deal negative damage --Fixed
+(3) Locations not connecting properly --Fixed
+(4) Take Command just inconsistent --Attempted to fix, ultimately declined
+(5) Flare command not running when called --Fixed, deleted, re-implemented and fixed again.
+(6) Player.name not being presented accordingly --fixed
+(7) Game not ending after death/completion -- partially corrected
+(8) Game itself crashing?? --Graphics driver needed update
+(9) Some kwazy stuff with static/non-static methods -- somewhat fixed
+(10) Rations broke, not -1'ing -- still brokey
+
 ## Application Evaluation (10 Marks for 5 improvements)
 *An evaluation with list of at least 5 ways the game can be improved or extended.*
+
+- For the take command to actually work
+- For the Rations to decrease when used
+- Buggy death sequence needs to be repaired
+- Some sort of Map to let the user know where they are going
+- Extensive gameplay to added, the game itself seems lack-luster- maybe a boss battle, more scenic action?
