@@ -87,9 +87,9 @@ Using this pattern each **Command** is a kind of **ZuulCommand** (inheritance) a
 | 11 | To initiate battle | Input after 'go [location' | to initiate a battle | As Expected | |   
 | 11 | To display display random enemy | Input none | to print a random enemy name | As Expected | |   
 | 12 | To Attack enemy | Input 1 | Display attack screen | As Expected | |   
-| 13 | To eat ration | Input 2 | Increase health | As Expected | If health at 5, no change witnessed |   
+| 13 | To eat ration | Input 2 | Increase health | As Expected | If health at 5, no change witnessed- ration doesnt -1 |   
 | 14 | To escape | Input 3 | display 'escape' attempt screen | As Expected | |   
-| 15 | Go elsewhere from Market | Input 'go abcd' | 'Go Where' | As Expected |  |   
+| 15 | Go elsewhere from Market | Input 'go abcd' | 'There are No exits' | As Expected*** | Runs a battle sequence but displays |   
 | 16 | Take any item available | Take [x] | Takes item and removes it from area | Fails | No logical response, feature removed? |   
 | 17 | To see if XP changed | Input Stats | Reveal a change in XP | As Expected | |   
 | 18 | To use Flare | Input FLARE | Flare Sequence initiated | As Expected | |   
