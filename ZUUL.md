@@ -58,7 +58,6 @@ Students can work in teams of 2 for this application.
 ### UML Use Case Diagram (20 Marks for 10 use cases)
 *The student should add a use case diagram summarising the functionality of the game* 
 
-![Use Case Diagram](https://github.com/BNU-CO452/bluej-apps21-2arrar/blob/master/app216-zuul2%20-%20REAL%20-%20Copy2/Game%20Designs/UML%20ACtor.PNG)  
 
 ### UML Class Diagram (20 marks for 10 classes)
 ![UML Class Diagram](https://github.com/BNU-CO452/bluej-apps21-2arrar/blob/master/app216-zuul2%20-%20REAL%20-%20Copy2/Game%20Designs/ClassDiagram.PNG)
@@ -121,17 +120,19 @@ These walkthroughs should include*
 *Each member of the team must have posted at least 5 issues and a total of 10 issues*
 
 -----------------I Worked Solo-------------------------
+***
 ----------Un-githubbed issues include------------------
-(1) Problems with integrating pre-created code (gamelogic into game) --Fixed
-(2) Enemy would deal negative damage --Fixed
-(3) Locations not connecting properly --Fixed
-(4) Take Command just inconsistent --Attempted to fix, ultimately declined
-(5) Flare command not running when called --Fixed, deleted, re-implemented and fixed again.
-(6) Player.name not being presented accordingly --fixed
-(7) Game not ending after death/completion -- partially corrected
-(8) Game itself crashing?? --Graphics driver needed update
-(9) Some kwazy stuff with static/non-static methods -- somewhat fixed
-(10) Rations broke, not -1'ing -- still brokey
+***
+* (1) Problems with integrating pre-created code (gamelogic into game) --Fixed
+* (2) Enemy would deal negative damage --Fixed
+* (3) Locations not connecting properly --Fixed
+* (4) Take Command just inconsistent --Attempted to fix, ultimately declined
+* (5) Flare command not running when called --Fixed, deleted, re-implemented and fixed again.
+* (6) Player.name not being presented accordingly --fixed
+* (7) Game not ending after death/completion -- partially corrected
+* (8) Game itself crashing?? --Graphics driver needed update
+* (9) Some kwazy stuff with static/non-static methods -- somewhat fixed
+* (10) Rations broke, not -1'ing -- still brokey
 
 ## Application Evaluation (10 Marks for 5 improvements)
 *An evaluation with list of at least 5 ways the game can be improved or extended.*
